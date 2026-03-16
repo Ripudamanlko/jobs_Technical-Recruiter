@@ -75,3 +75,16 @@ uv run python build_site_data.py
 # Serve the site locally
 cd site && python -m http.server 8000
 ```
+
+## Technical Recruiter workflow
+
+If you're using this fork to prioritize technical recruiting opportunities,
+generate a recruiter-focused briefing file:
+
+```bash
+uv run python make_technical_recruiter_prompt.py
+```
+
+This creates `technical_recruiter_prompt.md`, which ranks technical-ish roles
+with a **Recruiter Opportunity Score** (demand, pay, growth, title fit, and AI
+resilience) and includes ready-to-use prompts for sourcing and screening.
